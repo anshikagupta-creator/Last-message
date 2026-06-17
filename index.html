@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mood Birthday Card</title>
+
+<style>
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#0f172a;
+  font-family:Arial;
+  color:white;
+}
+
+.card{
+  width:90%;
+  max-width:360px;
+  padding:20px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.05);
+  text-align:center;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+h2{
+  color:gold;
+  font-size:18px;
+}
+
+button{
+  width:100%;
+  margin-top:10px;
+  padding:10px;
+  border:none;
+  border-radius:15px;
+  background:#60a5fa;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.03);
+}
+
+#msg{
+  margin-top:15px;
+  font-size:14px;
+  min-height:120px;
+  line-height:1.6;
+  color:#dbeafe;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <h2>🎨 Choose Your Mood</h2>
+
+  <button onclick="happy()">😊 Happy</button>
+  <button onclick="emotional()">💛 Emotional</button>
+  <button onclick="calm()">🌙 Calm</button>
+  <button onclick="final()">🎂 Final Message</button>
+
+  <div id="msg">Select a mood to see message 💫</div>
+
+</div>
+
+<script>
+
+function happy(){
+  document.getElementById("msg").innerHTML =
+  "😊 Keep smiling Dhruv! Today is your day full of happiness 🎉";
+}
+
+function emotional(){
+  document.getElementById("msg").innerHTML =
+  "💛 Some people are not just friends… they become memories that stay forever 🤍 — Anshika";
+}
+
+function calm(){
+  document.getElementById("msg").innerHTML =
+  "🌙 Stay peaceful Dhruv… good things always come to kind hearts ✨";
+}
+
+function final(){
+  document.getElementById("msg").innerHTML =
+  "🎂 Happy Birthday Dhruv ✨<br><br>" +
+  "You are more than a friend 💛<br>" +
+  "You are a special part of Anshika’s world 🤍<br><br>" +
+  "Stay happy, keep smiling always 🌟";
+}
+
+</script>
+
+</body>
+</html>
